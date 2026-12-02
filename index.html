@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shri Harshan | Python Backend Developer</title>
-<meta name="description" content="Portfolio of Shri Harshan, a Python backend developer building Flask and FastAPI apps with PostgreSQL.">
+<meta name="description" content="Portfolio of Shri Harshan, a Python backend developer building healthcare applications with Flask, FastAPI and PostgreSQL.">
 <meta name="keywords" content="Shri Harshan, Python, Flask, FastAPI, PostgreSQL, Backend Developer, Portfolio">
 <meta name="author" content="Shri Harshan">
 <meta name="theme-color" content="#F8F4EB">
@@ -113,6 +113,16 @@ nav{display:flex;align-items:center;justify-content:space-between;min-height:3.7
 .cta{display:flex;flex-direction:column;gap:.75rem;margin-top:2rem;width:100%}
 .socials{display:flex;gap:.25rem;margin:1.25rem 0 0 -.6rem}
 
+/* ---------- Experience ---------- */
+.job{display:grid;gap:.4rem;padding:1.4rem 0;border-bottom:1px solid var(--soft)}
+.job .when{font:.8rem var(--mono);color:var(--muted)}
+.job h3{font:600 1.15rem/1.3 var(--sans)}
+.job .org{font-weight:500}
+.job ul{list-style:disc;padding-left:1.2rem;margin-top:.4rem;color:var(--muted);font-size:.95rem}
+.job .step+.step{margin-top:1.1rem}
+.edu{margin-top:2rem;display:grid;gap:1.5rem}
+.edu ul.certs{list-style:disc;padding-left:1.2rem;color:var(--muted);font-size:.95rem}
+
 /* ---------- Skills ---------- */
 .skills{margin-top:0}
 .skill-row{display:grid;gap:.6rem;padding:1.1rem 0;border-bottom:1px solid var(--soft)}
@@ -164,13 +174,15 @@ footer .row{display:flex;flex-direction:column;gap:.5rem;border-top:1px solid va
   .nav-link{font-size:.92rem;padding:.25rem .5rem}
   .card{padding:2rem}
   .skill-row{grid-template-columns:12rem 1fr;gap:1.5rem;align-items:baseline}
+  .job{grid-template-columns:12rem 1fr;gap:1.5rem}
+  .edu{grid-template-columns:1fr 1fr}
   .cta{flex-direction:row;width:auto}
   .portrait{width:14rem}
   footer .row{flex-direction:row;justify-content:space-between}
 }
 @media(min-width:900px){
   .hero{flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:4rem;padding:5rem 0 6rem}
-  .skill-row{grid-template-columns:14rem 1fr}
+  .skill-row,.job{grid-template-columns:14rem 1fr}
   .portrait{width:17rem}
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
   .featured{grid-template-columns:1.25fr 1fr}
@@ -189,10 +201,11 @@ footer .row{display:flex;flex-direction:column;gap:.5rem;border-top:1px solid va
 <header id="navbar">
   <div class="wrap">
     <nav aria-label="Main">
-      <a href="#bio" class="brand" aria-label="Shri Harshan, back to top">H.</a>
+      <a href="#bio" class="brand" aria-label="Shri Harshan, back to top">— H.</a>
       <div class="nav-right">
         <div class="nav-links" id="nav-links">
           <a href="#about" class="nav-link">About</a>
+          <a href="#experience" class="nav-link">Experience</a>
           <a href="#skills" class="nav-link">Skills</a>
           <a href="#projects" class="nav-link">Projects</a>
           <a href="#contact" class="nav-link">Contact</a>
@@ -212,12 +225,13 @@ footer .row{display:flex;flex-direction:column;gap:.5rem;border-top:1px solid va
 
   <section id="bio" class="hero">
     <div class="portrait">
+      <span aria-hidden="true">SH</span>
       <img src="design/Images/portrait.png" width="256" height="320" alt="Portrait of Shri Harshan" fetchpriority="high" onerror="this.remove()">
     </div>
     <div class="hero-in">
-      <p class="eyebrow">Python Backend Developer</p>
+      <p class="eyebrow">Python Backend Developer · Margy Tech</p>
       <h1>Shri Harshan</h1>
-      <p class="lead muted">I build reliable web apps and APIs with Python, Flask, FastAPI and PostgreSQL, and I care about clean, readable code.</p>
+      <p class="lead muted">I build backend services and REST APIs for hospital healthcare applications with Python, Flask, FastAPI and PostgreSQL, and I care about clean, readable code.</p>
       <p class="stackline">Python · Flask · FastAPI · PostgreSQL</p>
       <div class="cta">
         <a href="#projects" class="btn btn-solid">View projects</a>
@@ -240,35 +254,79 @@ footer .row{display:flex;flex-direction:column;gap:.5rem;border-top:1px solid va
   <section id="about" class="narrow">
     <div class="sec-head"><span class="num">01</span><h2>About</h2></div>
     <p class="muted" style="margin-top:1.5rem;font-size:1.05rem">
-      I'm a computer science graduate who enjoys the backend side of the web: designing databases, building REST APIs, and making sure things keep working after they're deployed.
-      My projects use Flask and FastAPI with PostgreSQL or SQLite, and I put each one online so you can try it.
-      Right now I'm sharpening my Python skills in a hands-on training role and learning JavaScript to build better front ends.
+      I'm a backend developer at Margy Tech in Madurai, where I build healthcare applications for hospitals. I enjoy designing databases, building REST APIs with authentication, and making sure things keep working after they're deployed.
+      I started my career with a UI/UX internship, so I care about how the software feels as well as how it runs. Each of my projects is deployed online so you can try it.
     </p>
   </section>
 
+  <section id="experience" style="margin-top:var(--s5)">
+    <div class="sec-head"><span class="num">02</span><h2>Experience</h2></div>
+    <div class="job">
+      <p class="when">Aug 2026 – Present</p>
+      <div>
+        <p class="org">Margy Tech Private Limited · Madurai, Tamil Nadu</p>
+        <div class="step" style="margin-top:.6rem">
+          <h3>Backend Developer <span class="muted" style="font:400 .8rem var(--mono)">Oct 2026 – Present</span></h3>
+          <ul>
+            <li>Develop backend services and REST APIs for hospital healthcare applications using Python, Flask and FastAPI.</li>
+            <li>Design and manage application data with SQLAlchemy, PostgreSQL and SQLite.</li>
+          </ul>
+        </div>
+        <div class="step">
+          <h3>Python Developer Trainee <span class="muted" style="font:400 .8rem var(--mono)">Aug 2026 – Sep 2026</span></h3>
+          <ul><li>Completed hands-on training in backend and API development with Python before converting to a full-time role.</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="job">
+      <p class="when">Nov 2024 – Dec 2024</p>
+      <div>
+        <p class="org">Adinn Advertising Services Ltd · Madurai, Tamil Nadu</p>
+        <h3 style="margin-top:.6rem">UI/UX &amp; SEO Intern</h3>
+        <ul><li>Designed 10+ UI components in Figma, collaborated cross-functionally on user-centric design solutions, and executed off-page SEO strategies to boost domain authority.</li></ul>
+      </div>
+    </div>
+    <div class="edu">
+      <div>
+        <p class="label">Education</p>
+        <p style="font-weight:500">B.E. Computer Science and Engineering</p>
+        <p class="muted" style="font-size:.95rem">Velammal Engineering College, Chennai · Nov 2022 – Apr 2026</p>
+      </div>
+      <div>
+        <p class="label">Certifications</p>
+        <ul class="certs">
+          <li>Google UX Design Certificate (Google)</li>
+          <li>Responsive Web Design, HTML5 &amp; CSS3 (freeCodeCamp)</li>
+          <li>Google AI Essentials (Google)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section id="skills" class="narrow" style="margin-top:var(--s5)">
-    <div class="sec-head"><span class="num">02</span><h2>Skills</h2></div>
+    <div class="sec-head"><span class="num">03</span><h2>Skills</h2></div>
     <div class="skills">
-      <div class="skill-row"><h3>Backend</h3><ul class="tags"><li class="chip">Python</li><li class="chip">Flask</li><li class="chip">FastAPI</li><li class="chip">REST APIs</li><li class="chip">Flask-SQLAlchemy</li><li class="chip">SQLAlchemy</li><li class="chip">APScheduler</li></ul></div>
-      <div class="skill-row"><h3>Databases</h3><ul class="tags"><li class="chip">PostgreSQL</li><li class="chip">SQL</li><li class="chip">SQLite</li><li class="chip">Neon</li></ul></div>
+      <div class="skill-row"><h3>Backend</h3><ul class="tags"><li class="chip">Python</li><li class="chip">Flask</li><li class="chip">FastAPI</li><li class="chip">REST APIs</li><li class="chip">Authentication</li><li class="chip">Authorization</li><li class="chip">Session management</li><li class="chip">Flask-SQLAlchemy</li><li class="chip">SQLAlchemy</li><li class="chip">psycopg2</li><li class="chip">APScheduler</li></ul></div>
+      <div class="skill-row"><h3>Databases</h3><ul class="tags"><li class="chip">PostgreSQL</li><li class="chip">SQL</li><li class="chip">SQLite</li></ul></div>
       <div class="skill-row"><h3>Frontend</h3><ul class="tags"><li class="chip">HTML5</li><li class="chip">CSS</li><li class="chip">Tailwind CSS</li><li class="chip">Jinja2</li><li class="chip">JavaScript</li></ul></div>
-      <div class="skill-row"><h3>Tools and deployment</h3><ul class="tags"><li class="chip">Git</li><li class="chip">GitHub</li><li class="chip">VS Code</li><li class="chip">Figma</li><li class="chip">Chrome DevTools</li><li class="chip">Render</li></ul></div>
+      <div class="skill-row"><h3>Tools and deployment</h3><ul class="tags"><li class="chip">Git</li><li class="chip">GitHub</li><li class="chip">VS Code</li><li class="chip">Figma</li><li class="chip">Chrome DevTools</li><li class="chip">Render</li><li class="chip">Neon</li></ul></div>
+      <div class="skill-row"><h3>Core concepts</h3><ul class="tags"><li class="chip">OOP</li><li class="chip">DBMS</li><li class="chip">SDLC</li><li class="chip">Debugging</li><li class="chip">Version control</li><li class="chip">Responsive design</li></ul></div>
     </div>
   </section>
 
   <section id="projects" style="margin-top:var(--s5)">
-    <div class="sec-head"><span class="num">03</span><h2>Projects</h2><a href="https://github.com/harshanrepo?tab=repositories" target="_blank" rel="noopener noreferrer">All on GitHub ↗</a></div>
+    <div class="sec-head"><span class="num">04</span><h2>Projects</h2><a href="https://github.com/harshanrepo?tab=repositories" target="_blank" rel="noopener noreferrer">All on GitHub ↗</a></div>
     <p class="muted" style="margin-top:1.25rem;max-width:36rem">Each project is deployed, so you can open the demo and click around.</p>
 
     <div class="stack">
       <article class="card lift reveal featured">
         <div class="proj">
-          <p class="idx">03.1 · Featured</p>
+          <p class="idx">04.1 · Featured</p>
           <div><h3>resolveDesk</h3><p class="sub">Help desk and ticket management system</p></div>
           <div><p class="label">Problem</p><p class="muted">Support requests get lost without a clear path from creation to resolution, and not everyone should be able to change every ticket.</p></div>
           <div><p class="label">What it does</p>
             <ul class="pts">
-              <li>Tracks support tickets from creation to resolution.</li>
+              <li>Session authentication and a full ticket lifecycle, from creation to resolution.</li>
               <li>Separate access levels for users, support staff and admins.</li>
               <li>Role-based permissions decide who can create, assign and close tickets.</li>
             </ul></div>
@@ -293,11 +351,11 @@ footer .row{display:flex;flex-direction:column;gap:.5rem;border-top:1px solid va
 
       <div class="grid2" style="display:grid;gap:1.5rem">
         <article class="card lift reveal proj">
-          <p class="idx">03.2</p>
+          <p class="idx">04.2</p>
           <div><h3>Argus</h3><p class="sub">API uptime monitoring tool</p></div>
           <div><p class="label">Problem</p><p class="muted">You only find out an API is down when someone complains.</p></div>
-          <div><p class="label">What it does</p><p class="muted" style="font-size:.92rem">Checks your APIs on a schedule and shows the status of every endpoint in real time. APScheduler runs the checks in the background so the dashboard always shows fresh results.</p></div>
-          <ul class="tags" aria-label="Tech stack"><li class="chip">Python</li><li class="chip">Flask</li><li class="chip">PostgreSQL</li><li class="chip">APScheduler</li><li class="chip">Tailwind CSS</li></ul>
+          <div><p class="label">What it does</p><p class="muted" style="font-size:.92rem">Automates endpoint health checks every 5 minutes with APScheduler and shows live results on a glass-morphism dashboard. Deployed on Render and Neon.</p></div>
+          <ul class="tags" aria-label="Tech stack"><li class="chip">Python</li><li class="chip">Flask</li><li class="chip">PostgreSQL</li><li class="chip">APScheduler</li><li class="chip">Tailwind CSS</li><li class="chip">Neon</li></ul>
           <div class="links">
             <a class="btn btn-solid" href="https://argus-api-uptime-monitor.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Argus live demo (opens in a new tab)">Live demo ↗</a>
             <a class="btn btn-ghost" href="https://github.com/harshanrepo/Argus-API-Uptime-Monitor" target="_blank" rel="noopener noreferrer" aria-label="Argus source code (opens in a new tab)">Source code</a>
@@ -305,10 +363,10 @@ footer .row{display:flex;flex-direction:column;gap:.5rem;border-top:1px solid va
         </article>
 
         <article class="card lift reveal proj">
-          <p class="idx">03.3</p>
+          <p class="idx">04.3</p>
           <div><h3>SpendWise</h3><p class="sub">Expense tracker</p></div>
           <div><p class="label">Problem</p><p class="muted">It's hard to see where your money goes without a record.</p></div>
-          <div><p class="label">What it does</p><p class="muted" style="font-size:.92rem">Log expenses, sort them into categories and see where your money goes on a secure dashboard. Each user only sees their own data, behind a login.</p></div>
+          <div><p class="label">What it does</p><p class="muted" style="font-size:.92rem">A secure multi-user expense tracker with Flask session authentication and SQL-based category spending insights. Each user only sees their own data. Hosted on Render.</p></div>
           <ul class="tags" aria-label="Tech stack"><li class="chip">Python</li><li class="chip">Flask</li><li class="chip">PostgreSQL</li></ul>
           <div class="links">
             <a class="btn btn-solid" href="https://expense-tracker-1-augk.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="SpendWise live demo (opens in a new tab)">Live demo ↗</a>
@@ -320,13 +378,14 @@ footer .row{display:flex;flex-direction:column;gap:.5rem;border-top:1px solid va
   </section>
 
   <section id="contact" class="contact">
-    <div class="sec-head"><span class="num">04</span><h2>Get in touch</h2></div>
+    <div class="sec-head"><span class="num">05</span><h2>Get in touch</h2></div>
     <p class="big">Have a project or a role in mind? I'd love to hear about it.</p>
     <div class="btns">
       <a href="mailto:shriharshan.dev@gmail.com" class="btn btn-solid">Email me</a>
       <a href="https://www.linkedin.com/in/mrshri-harshan/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="LinkedIn (opens in a new tab)">LinkedIn ↗</a>
       <a href="https://github.com/harshanrepo" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub (opens in a new tab)">GitHub ↗</a>
     </div>
+    <a class="mail" href="mailto:shriharshan.dev@gmail.com">shriharshan.dev@gmail.com</a>
   </section>
 </main>
 
